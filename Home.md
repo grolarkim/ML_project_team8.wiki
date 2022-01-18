@@ -1,5 +1,8 @@
 ![](https://images.velog.io/images/grolar812/post/81d9c053-60cc-4784-b399-cc339d069eae/image.png)
 
+시연영상
+https://youtu.be/tYuXAfFs5tM
+
 #### 조원
 * 김명준 : 머신러닝 https://github.com/grolarkim
 * 박진영 : 프론트 https://github.com/jinyoung26
