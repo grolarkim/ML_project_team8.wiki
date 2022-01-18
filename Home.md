@@ -5,7 +5,7 @@ Welcome to the ML_project_team8 wiki!
 * 박진영 : 프론트 https://github.com/jinyoung26
 * 이가을 : 프론트 https://github.com/gaeul2
 * 이상호 : 백엔드 https://github.com/Lowkey0326-dev
-* 이성 : 백엔드 https://github.com/Roadman-Lee
+* 이성 : 백엔드, 데이터 베이스 https://github.com/Roadman-Lee
 
 ### [계획](https://github.com/grolarkim/ML_project_team8/wiki/%EA%B3%84%ED%9A%8D)
 
