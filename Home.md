@@ -1,4 +1,4 @@
-Welcome to the ML_project_team8 wiki!
+![](https://images.velog.io/images/grolar812/post/81d9c053-60cc-4784-b399-cc339d069eae/image.png)
 
 #### 조원
 * 김명준 : 머신러닝 https://github.com/grolarkim
